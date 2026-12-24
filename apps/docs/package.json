@@ -12,7 +12,7 @@
     "@treeui/icons": "workspace:*",
     "@treeui/tokens": "workspace:*",
     "@treeui/vue": "workspace:*",
-    "vue": "^3.5.45"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@storybook/addon-vitest": "^10.6.6",
